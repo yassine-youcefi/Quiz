@@ -1,3 +1,5 @@
+
+
 # Quiz
 Quiz management application 
 
@@ -21,7 +23,7 @@ Can create, update and delete quizzes, and also be able to create questions and 
 The student after having connected to his session, he will be able to choose one of the quizzes, then click to start, after having applied his own answers the results will be displayed.
 
 - Note:
-the students must respect the tempt of the exam, if not the exam will be kept in the state or the time and finish
+the students must respect the time of the exam, if not the exam will be kept in the state or the time and finish
 
  ![](main/static/students.gif)
 
@@ -333,4 +335,3 @@ OAuthLib - Python Framework for OAuth1 & OAuth2
 | `answers()` | `None` | This view return will delete Answer instances,  = 201 |
 
 ---
-
